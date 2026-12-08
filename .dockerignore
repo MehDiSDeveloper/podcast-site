@@ -13,3 +13,4 @@ prisma/*.db-journal
 .vscode
 *.tsbuildinfo
 npm-debug.log*
+OWNER-*

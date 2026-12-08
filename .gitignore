@@ -58,3 +58,6 @@ next-env.d.ts
 
 # local Claude Code settings
 .claude/settings.local.json
+
+# owner emergency guide and secrets: local only, never commit
+/OWNER-*
