@@ -61,3 +61,6 @@ next-env.d.ts
 
 # owner emergency guide and secrets: local only, never commit
 /OWNER-*
+
+# scratch files
+/tmp/

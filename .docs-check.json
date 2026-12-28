@@ -1,0 +1,5 @@
+{
+  "exempt": {
+    "AGENTS.md": "written and restored by next dev, not ours to edit"
+  }
+}
