@@ -94,4 +94,3 @@ Never run `npm run dev` / `next start` on the host.
 - UI copy in Persian; code, comments and commits in English.
 - Commit messages: short, lowercase, human style, no AI co-author trailer.
 - Before committing code: lint and typecheck (via Docker) must pass with zero warnings.
-- word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word 
